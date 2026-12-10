@@ -1,0 +1,49 @@
+Step 00 --- Readiness Check
+Tool Versions
+  Tool              Version            Status
+  Node.js           v26.14.0           Installed
+npm               11.21.3            Installed
+Git               2.53.0.windows.1   Installed
+Wrangler          4.172.0            Installed
+Antigravity CLI   1.1.9              Installed, login eligibility issue
+Seven Readiness Checks
+  Check                   Passed?                 What I read
+  1. Git and GitHub      Yes                     Forked and cloned
+repository using GitHub
+Desktop.
+
+  2. The terminal        Yes                     Practised PowerShell
+commands and
+environment variables.
+
+  3. Reading TypeScript  Yes                     Practised types,
+validation, async/await
+and HTTP error
+handling.
+
+  4. HTTP, JSON and APIs Yes                     Tested GitHub API using
+curl.exe and received
+HTTP 200.
+
+  5. SQL basics          Yes                     Practised foreign keys,
+JOIN, WHERE, GROUP BY
+and SUM.
+
+  6. Keeping secrets     Yes                     Learned about API keys,
+safe                                            .gitignore and rotating
+exposed secrets.
+7. Working with an AI  Partial                 Created Claude Project
+project                                         and connected GitHub,
+but Claude Code
+requires a paid plan.
+Antigravity login
+eligibility issue
+remains unresolved.
+Reflection
+- What I learned: I learned how to use Git, GitHub, PowerShell, APIs,
+  TypeScript and SQL basics.
+- What was difficult and how I solved it: I had some difficulty with
+  PowerShell commands and setting up tools. I solved these problems by
+  following instructions and practising step by step.
+- What I will learn next: I will learn how to use AI tools, understand
+  code, and build projects step by step.
