@@ -1,0 +1,5 @@
+# Generate a strong secret for local dev:
+# node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+BETTER_AUTH_SECRET=replace-with-a-32-byte-random-hex-secret
+BETTER_AUTH_URL=http://localhost:8787
+DATABASE_URL=postgresql://user:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
