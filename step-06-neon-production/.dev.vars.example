@@ -1,0 +1,10 @@
+# Generate a strong secret for local dev:
+# node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+BETTER_AUTH_SECRET=replace-with-a-32-byte-random-hex-secret
+BETTER_AUTH_URL=http://localhost:8787
+# Owner connection string used only by db:migrate and db:seed (never in Worker secrets)
+DATABASE_URL=postgresql://owner:password@ep-example.region.aws.neon.tech/neondb?sslmode=require
+# Least-privilege connector role password (used by db:migrate to configure stockroom_app)
+CONNECTOR_PASSWORD=replace-with-connector-role-password
+# Local Hyperdrive override for `npm run dev` (least-privilege role, direct non-pooler host)
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://stockroom_app:password@ep-example.region.aws.neon.tech:5432/neondb?sslmode=require
